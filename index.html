@@ -5,10 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Medira | Health, made clear</title>
-  <meta name="description" content="Medira is building simple, trustworthy tools that help people understand their health.">
-  <meta name="theme-color" content="#f4f8f6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1f1c" media="(prefers-color-scheme: dark)">
+  <title>Medira Health | Consultations, diagnostics and lab testing</title>
+  <meta name="description" content="Medira Health is a clinician-led outpatient clinic offering general consultations, diagnostics and lab testing. Book appointments and see your test results online.">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
@@ -16,53 +15,156 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header container">
-    <a class="wordmark" href="./" aria-label="Medira home">
-      <svg class="wordmark-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-        <rect width="32" height="32" rx="8"/>
-        <path d="M5 17h6l2.5-6 3.5 12 2.5-8 1.5 2h6"/>
-      </svg>
-      <span>medira</span>
-    </a>
-    <a class="header-link" href="mailto:hello@medira.health">Contact</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="./">
+        <svg class="wordmark-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8"/>
+          <path d="M5 17h6l2.5-6 3.5 12 2.5-8 1.5 2h6"/>
+        </svg>
+        <span>Medira Health</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li class="nav-optional"><a href="#services">Services</a></li>
+          <li class="nav-optional"><a href="#your-data">Your data</a></li>
+          <li class="nav-optional"><a href="#contact">Contact</a></li>
+          <li><a class="button button-small" href="https://portal.medira.health/">Patient portal</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
-    <section class="hero container" aria-labelledby="hero-title">
-      <h1 id="hero-title">Health, made clear.</h1>
-      <p class="lede">Medira is building simple, trustworthy tools that help people understand their health and make confident decisions about it. We're getting ready to launch.</p>
-      <a class="button" href="mailto:hello@medira.health?subject=Hello%20Medira">Email us</a>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Outpatient care, run by clinicians.</h1>
+          <p class="lede">General consultations, diagnostics and lab testing in one place. Book an appointment online and get your test results through our patient portal.</p>
+          <div class="actions">
+            <a class="button" href="https://portal.medira.health/">Book an appointment</a>
+            <a class="button button-secondary" href="#contact">Contact us</a>
+          </div>
+        </div>
+
+        <aside class="panel" aria-labelledby="portal-title">
+          <h2 id="portal-title">Patient portal</h2>
+          <p>Already a patient? Log in to:</p>
+          <ul class="check-list">
+            <li>Book, move or cancel appointments</li>
+            <li>See your test results</li>
+            <li>Update your contact details</li>
+          </ul>
+          <a class="button button-block" href="https://portal.medira.health/">Log in to the portal</a>
+          <p class="panel-note">New patient? <a href="#contact">Contact us</a> to register.</p>
+        </aside>
+      </div>
     </section>
 
-    <div class="container">
-      <svg class="pulse" viewBox="0 0 1200 96" preserveAspectRatio="xMinYMid slice" aria-hidden="true" focusable="false">
-        <path pathLength="1" d="M0 56H150l14-18 14 18h22l12 0 16-46 22 78 18-58 12 26h28l16-12 14 12H1200"/>
-      </svg>
-    </div>
+    <section id="services" class="section section-tint" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">Our services</h2>
+        <p class="section-intro">Your doctor, your tests and your results all in one place.</p>
+        <ul class="service-list">
+          <li class="service">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg>
+            </span>
+            <h3>General consultations</h3>
+            <p>See a doctor about new symptoms, ongoing conditions, check-ups or referrals.</p>
+          </li>
+          <li class="service">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" focusable="false"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </span>
+            <h3>Diagnostics</h3>
+            <p>Examinations and diagnostic tests to find out what's going on and plan the right treatment.</p>
+          </li>
+          <li class="service">
+            <span class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2"/><path d="M8.5 2h7"/><path d="M14.5 16h-5"/></svg>
+            </span>
+            <h3>Lab testing</h3>
+            <p>Blood, urine and other lab tests, with your results available online.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-    <section class="values container" aria-labelledby="values-title">
-      <h2 id="values-title">What we care about</h2>
-      <dl class="value-list">
-        <div class="value">
-          <dt>Plain language</dt>
-          <dd>Health information written so anyone can follow it, without the jargon.</dd>
+    <section class="section" aria-labelledby="steps-title">
+      <div class="container">
+        <h2 id="steps-title">How it works</h2>
+        <ol class="steps">
+          <li>
+            <h3>Book</h3>
+            <p>Choose a time in the patient portal, or contact us and we'll book it for you.</p>
+          </li>
+          <li>
+            <h3>Visit</h3>
+            <p>Come in for your consultation, examination or test.</p>
+          </li>
+          <li>
+            <h3>Get your results</h3>
+            <p>Your results appear in the patient portal when they're ready, and you can go through them with your doctor.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="your-data" class="section section-tint" aria-labelledby="data-title">
+      <div class="container two-col">
+        <div>
+          <span class="service-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h2 id="data-title">Your data stays private</h2>
+          <p class="section-intro">Your medical records and test results are some of the most personal information you have. Protecting them is part of caring for you.</p>
         </div>
-        <div class="value">
-          <dt>Privacy first</dt>
-          <dd>Your health data is personal, and we treat it that way.</dd>
+        <ul class="check-list check-list-spaced">
+          <li>We only collect the information we need to care for you.</li>
+          <li>Your records are confidential. We only share them with your consent or when the law requires it.</li>
+          <li>We will never ask for your portal password by email, text message or phone.</li>
+          <li>If a message from us looks suspicious, don't click any links in it. Contact us directly using the details on this page.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>About Medira Health</h2>
+          <p class="section-intro">Medira Health was founded about ten years ago by a small group of clinicians. Today our team of around 50 people, from clinicians to reception and support staff, cares for several thousand local patients.</p>
         </div>
-        <div class="value">
-          <dt>Grounded in evidence</dt>
-          <dd>Built on current medical research, not trends.</dd>
+        <div class="panel">
+          <h2>Contact us</h2>
+          <dl class="contact-list">
+            <div>
+              <dt>Phone</dt>
+              <dd><span class="placeholder">Add phone number</span></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@medira.health">hello@medira.health</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd><span class="placeholder">Add street address and city</span></dd>
+            </div>
+            <div>
+              <dt>Opening hours</dt>
+              <dd><span class="placeholder">Add opening hours</span></dd>
+            </div>
+          </dl>
         </div>
-      </dl>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer container">
-    <p>&copy; 2026 Medira</p>
-    <a href="mailto:hello@medira.health">hello@medira.health</a>
-    <p class="disclaimer">Medira does not provide medical advice. In an emergency, call your local emergency number.</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Medira Health</p>
+      <p>We don't provide emergency care. In an emergency, call your local emergency number.</p>
+    </div>
   </footer>
 </body>
 </html>
